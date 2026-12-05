@@ -42,12 +42,14 @@ jobs:
       - run: cargo test --workspace
 
   # Same gate as `cargo coverage` locally: 100% lines and regions.
+  # Pinned: stable 1.100 reports regions in `tracing` macros as uncovered even
+  # though the code runs, and 1.99 measures the same code at 100%.
   coverage:
     name: Coverage
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@1.99.1
         with:
           components: llvm-tools
       - uses: Swatinem/rust-cache@v2
