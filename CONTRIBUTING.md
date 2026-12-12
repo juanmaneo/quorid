@@ -21,9 +21,9 @@ cargo fmt --all --check
 cargo coverage                # tests + coverage report; fails below 100% lines/regions
 ```
 
-`cargo coverage` is the same gate CI runs. It is pinned to a specific toolchain
-because coverage of macro-generated code can differ between compiler versions;
-see `.github/workflows/ci.yml`. If you add code, add tests: CI gates line and
+`cargo coverage` is the same gate CI runs. CI pins the coverage job to a specific
+toolchain because coverage of macro-generated code can differ between compiler
+versions; see `.github/workflows/ci.yml`. If you add code, add tests: CI gates line and
 region coverage at 100%, and the project also aims to keep function coverage at
 100%.
 

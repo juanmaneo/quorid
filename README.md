@@ -286,9 +286,9 @@ pull request: format + clippy, tests on Linux and macOS, and the coverage gate.
 
 ### Contributing
 
-See [CONTRIBUTING](.github/CONTRIBUTING.md) for setup, the 100% coverage gate,
+See [CONTRIBUTING](CONTRIBUTING.md) for setup, the 100% coverage gate,
 and the pull-request process. Please report security issues privately, not in a
-public issue: see [SECURITY](.github/SECURITY.md).
+public issue: see [SECURITY](SECURITY.md).
 
 ## License
 
