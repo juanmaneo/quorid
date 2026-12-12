@@ -284,6 +284,12 @@ the OS fail for real, e.g. a directory where a file is expected.
 CI (`.github/workflows/ci.yml`) runs the same three checks on every push and
 pull request: format + clippy, tests on Linux and macOS, and the coverage gate.
 
+### Contributing
+
+See [CONTRIBUTING](.github/CONTRIBUTING.md) for setup, the 100% coverage gate,
+and the pull-request process. Please report security issues privately, not in a
+public issue: see [SECURITY](.github/SECURITY.md).
+
 ## License
 
 Licensed under the [Apache License, Version 2.0](LICENSE).

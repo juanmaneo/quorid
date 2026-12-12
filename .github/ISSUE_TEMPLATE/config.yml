@@ -1,0 +1,6 @@
+blank_issues_enabled: true
+
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/juanmaneo/quorid/security/policy
+    about: Please report vulnerabilities privately instead of opening an issue.
